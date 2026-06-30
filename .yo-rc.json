@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.20.0",
+    "sdksVersions": {},
+    "version": "1.23.0",
+    "libraryName": "hello-one",
+    "libraryId": "2cfac551-476b-4b19-b90e-a76eb36fab55",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "HelloOne",
+    "solutionShortDescription": "HelloOne description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

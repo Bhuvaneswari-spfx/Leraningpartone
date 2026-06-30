@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "helloworlds-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/helloworlds/HelloworldsWebPart.js",
+          "manifest": "./src/webparts/helloworlds/HelloworldsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HelloworldsWebPartStrings": "lib/webparts/helloworlds/loc/{locale}.js"
+  }
+}
